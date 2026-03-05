@@ -1,0 +1,36 @@
+#clockContainer{  
+    position: relative;
+    margin: auto;
+    height: 70vw;
+    width: 70vw; 
+    background: url(clock.png) no-repeat;
+    background-size: 100%;
+}
+
+#hour, #minute, #second{
+    position: absolute;
+    background: black;
+    border-radius: 10px; 
+    transform-origin: bottom;
+}
+#hour{
+    width: 1.8%;
+    height: 25%;
+    top: 8.1%;
+    left: 44%;
+    opacity: 0.8;  
+}
+#minute{
+    width: 1.8%;
+    height: 25%;
+    top: 8.1%;
+    left: 44%;
+    opacity: 0.8;
+}
+#second{
+    width: 1.8%;
+    height: 25%;
+    top: 8.1%;
+    left: 44%;
+    opacity: 0.8;
+}
